@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCAF — Plane Crazy Armed Forces</title>
+  <meta name="description" content="Official command hub of the Plane Crazy Armed Forces (PCAF). Calm precision, nine-tier sovereign hierarchy, three-branch governance, and total supremacy across Naval, Ground, Air, and Tech." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/pill.css" />
+</head>
+<body>
+
+  <!-- Calm Atmospheric Liquid-Mist Backdrop -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="noise-layer" aria-hidden="true"></div>
+
+  <!-- Floating Frosted Glass Navbar -->
+  <div class="nav-wrap">
+    <nav class="navbar">
+      <a href="#top" class="brand">
+        <span class="flag-mini-horizontal" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>
+          <span class="brand-name">PCAF</span>
+          <span class="brand-sub">SOVEREIGN COMMAND</span>
+        </span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#doctrine">Supremacy</a></li>
+        <li><a href="#sectors">Sectors</a></li>
+        <li><a href="#hierarchy">9 Ranks</a></li>
+        <li><a href="#governance">Rules</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <span class="status-chip">
+          <span class="status-dot"></span>
+          ENLISTMENT LIVE
+        </span>
+      </div>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- ======================================================
+         HERO SECTION
+         ====================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="calm-badge">
+            <span class="flag-mini-horizontal sm" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Plane Crazy Armed Forces · Official Hub</span>
+          </div>
+
+          <h1 class="hero-title">
+            Quiet precision.<br />
+            <span class="serif-glow">Uncontested</span> dominance.
+          </h1>
+
+          <p class="hero-lead">
+            Welcome to the <strong>Plane Crazy Armed Forces (PCAF)</strong> — the standard every other faction measures itself against and quietly fails to reach. No loud chaos, no amateur blueprints. Just disciplined engineering, a nine-tier sovereign hierarchy, and complete lock over sea, land, sky, and experimental tech.
+          </p>
+
+          <div class="hero-actions">
+            <!-- THE SMALL RUBBERY STRETCHY PILL -->
+            <div class="pill-stage">
+              <button class="rubber-pill" type="button" data-open-enlist>
+                <span class="rubber-pill-orb" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="rubber-pill-text">Fill this form to get in</span>
+                <span class="rubber-pill-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+
+            <a href="#hierarchy" class="glass-link-btn">
+              Inspect the 9 Ranks &darr;
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-glass">
+              <strong>09</strong>
+              <span>Command Ranks</span>
+            </div>
+            <div class="metric-glass">
+              <strong>04</strong>
+              <span>Combat Sectors</span>
+            </div>
+            <div class="metric-glass">
+              <strong>03</strong>
+              <span>Gov Branches</span>
+            </div>
+            <div class="metric-glass">
+              <strong>00</strong>
+              <span>Real Rivals</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calm Frosted Glass Flag Showcase (Pure Horizontal Yellow-White-Yellow, NO Symbol) -->
+        <div class="flag-glass-card glass" id="flagShowcaseCard">
+          <div class="flag-stage">
+            <img src="assets/flag.svg" alt="Official PCAF Flag — Horizontal Yellow, White, Yellow triband with no symbol" />
+          </div>
+          <div class="flag-meta-row">
+            <span class="flag-meta-label">OFFICIAL STANDARD</span>
+            <span class="flag-meta-value">Horizontal · Yellow / White / Yellow</span>
+          </div>
+          <div class="floating-glass-tag">
+            <div>
+              <strong>Zero Emblems. Zero Clutter.</strong><br />
+              Three horizontal stripes everyone recognizes instantly.
+            </div>
+            <em>APEX BANNER</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calm Glass Propaganda Ticker -->
+    <div class="glass-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">THE GOLD STANDARD OF PLANE CRAZY <i class="marquee-dot"></i></span>
+        <span class="marquee-item">9-TIER SOVEREIGN HIERARCHY <i class="marquee-dot"></i></span>
+        <span class="marquee-item">EXECUTIVE · LEGISLATIVE · JUDICIARY <i class="marquee-dot"></i></span>
+        <span class="marquee-item">NAVAL · GROUND · AIR · TECH <i class="marquee-dot"></i></span>
+        <span class="marquee-item">DISCIPLINE OVER NOISE <i class="marquee-dot"></i></span>
+        <span class="marquee-item">OTHER FACTIONS BORROW OUR BLUEPRINTS <i class="marquee-dot"></i></span>
+        <!-- Seamless Loop Duplicate -->
+        <span class="marquee-item">THE GOLD STANDARD OF PLANE CRAZY <i class="marquee-dot"></i></span>
+        <span class="marquee-item">9-TIER SOVEREIGN HIERARCHY <i class="marquee-dot"></i></span>
+        <span class="marquee-item">EXECUTIVE · LEGISLATIVE · JUDICIARY <i class="marquee-dot"></i></span>
+        <span class="marquee-item">NAVAL · GROUND · AIR · TECH <i class="marquee-dot"></i></span>
+        <span class="marquee-item">DISCIPLINE OVER NOISE <i class="marquee-dot"></i></span>
+        <span class="marquee-item">OTHER FACTIONS BORROW OUR BLUEPRINTS <i class="marquee-dot"></i></span>
+      </div>
+    </div>
+
+    <!-- ======================================================
+         01 // SUPREMACY DOCTRINE (THE GLAZE)
+         ====================================================== -->
+    <section id="doctrine" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">01 // WHY PCAF STANDS ALONE</span>
+            <h2 class="section-title">Not a group.<br />A <span class="serif-soft">sovereign superpower.</span></h2>
+          </div>
+          <p class="section-desc">
+            Most factions peak as a messy Discord server full of brick jets and empty threats. PCAF operates like a legitimate military state — calm, structured, and leagues ahead in pure engineering.
+          </p>
+        </div>
+
+        <div class="glaze-grid">
+          <article class="bouncy-card glass reveal">
+            <span class="card-index">STANDARD 01</span>
+            <h3>Generational Engineering</h3>
+            <p>
+              Every PCAF craft is tuned to perfection. Clean motor-locks, razor-sharp silhouettes, balanced weapon systems, and zero sloppy tutorial copies. When we spawn, public servers stop fighting and start spectating.
+            </p>
+          </article>
+
+          <article class="bouncy-card glass reveal">
+            <span class="card-index">STANDARD 02</span>
+            <h3>Real Order, Zero Circus</h3>
+            <p>
+              Backed by a strict nine-tier command ladder, verified rosters, logged training sessions, and formal promotion trials. You don't beg for a rank in PCAF — you earn your stripes through undeniable skill.
+            </p>
+          </article>
+
+          <article class="bouncy-card glass reveal">
+            <span class="card-index">STANDARD 03</span>
+            <h3>Instant Deterrence</h3>
+            <p>
+              The horizontal Yellow-White-Yellow banner doesn't need a complicated crest to command respect. The moment our squadrons enter airspace or waters, rival coalitions either negotiate diplomacy or quietly leave the lobby.
+            </p>
+          </article>
+        </div>
+
+        <div class="sovereign-banner glass reveal">
+          <p class="sovereign-quote">
+            “Other factions argue in global chat to feel relevant. <span>PCAF</span> deploys in complete silence, clears the theater, logs the operation, and moves on.”
+          </p>
+          <div class="sovereign-foot">
+            <p>PCAF HIGH COMMAND — OFFICE OF THE SUPREME CAPTAIN</p>
+            <div class="pill-stage">
+              <button class="rubber-pill" type="button" data-open-enlist>
+                <span class="rubber-pill-orb" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="rubber-pill-text">Fill this form to get in</span>
+                <span class="rubber-pill-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         02 // FOUR SECTORS OF OPERATION
+         ====================================================== -->
+    <section id="sectors" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">02 // OPERATIONAL SECTORS</span>
+            <h2 class="section-title">Four domains.<br />Zero <span class="serif-soft">blind spots.</span></h2>
+          </div>
+          <p class="section-desc">
+            Every operator trains inside the branch where they hit hardest — from ocean dreadnoughts to classified engineering labs.
+          </p>
+        </div>
+
+        <div class="sectors-grid">
+          <article class="bouncy-card glass sector-card reveal">
+            <div>
+              <div class="sector-head">
+                <div class="sector-orb-icon" aria-hidden="true">⚓</div>
+                <span class="sector-pill-tag">SECTOR 01 // SEA</span>
+              </div>
+              <h3>Naval Sector</h3>
+              <p>
+                Home of PCAF Marines and heavy fleet architects. Stabilized battleships, aircraft carriers, stealth subs, and escort destroyers built to lock down every horizon on the water.
+              </p>
+            </div>
+            <div class="sector-foot">
+              <span class="sector-role-tag">ENTRY ROLE: MARINE</span>
+              <button class="sector-join-btn" type="button" data-open-enlist data-sector-prefill="Naval">
+                Enlist Naval &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass sector-card reveal">
+            <div>
+              <div class="sector-head">
+                <div class="sector-orb-icon" aria-hidden="true">🛡️</div>
+                <span class="sector-pill-tag">SECTOR 02 // LAND</span>
+              </div>
+              <h3>Ground Sector</h3>
+              <p>
+                Home of PCAF Soldiers and armored tacticians. Composite-plated MBTs, agile IFVs, anti-air batteries, and heavy siege platforms engineered to hold every inch of terrain.
+              </p>
+            </div>
+            <div class="sector-foot">
+              <span class="sector-role-tag">ENTRY ROLE: SOLDIER</span>
+              <button class="sector-join-btn" type="button" data-open-enlist data-sector-prefill="Ground">
+                Enlist Ground &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass sector-card reveal">
+            <div>
+              <div class="sector-head">
+                <div class="sector-orb-icon" aria-hidden="true">✈️</div>
+                <span class="sector-pill-tag">SECTOR 03 // SKY</span>
+              </div>
+              <h3>Air Sector</h3>
+              <p>
+                Home of PCAF Pilots and aerial supremacy aces. Hyper-agile dogfighters, fifth-gen stealth jets, and precision strike squadrons that turn the entire sky into a no-fly zone.
+              </p>
+            </div>
+            <div class="sector-foot">
+              <span class="sector-role-tag">ENTRY ROLE: PILOT</span>
+              <button class="sector-join-btn" type="button" data-open-enlist data-sector-prefill="Air">
+                Enlist Air &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass sector-card reveal">
+            <div>
+              <div class="sector-head">
+                <div class="sector-orb-icon" aria-hidden="true">⚡</div>
+                <span class="sector-pill-tag">SECTOR 04 // R&amp;D</span>
+              </div>
+              <h3>Tech Sector</h3>
+              <p>
+                The classified R&amp;D backbone powering all three armed branches — advanced motor-lock mechanics, guided ordnance, logic rigs, and experimental systems nobody else can reverse-engineer.
+              </p>
+            </div>
+            <div class="sector-foot">
+              <span class="sector-role-tag">ENTRY ROLE: SPECIALIST</span>
+              <button class="sector-join-btn" type="button" data-open-enlist data-sector-prefill="Tech">
+                Enlist Tech &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         03 // THE OFFICIAL 9-TIER PCAF HIERARCHY
+         ====================================================== -->
+    <section id="hierarchy" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">03 // OFFICIAL CHAIN OF COMMAND</span>
+            <h2 class="section-title">The Nine-Tier <span class="serif-soft">Hierarchy.</span></h2>
+          </div>
+          <p class="section-desc">
+            Every single rank has clear authority, expectations, and logged promotion criteria. Tap any rank card to inspect its mandate.
+          </p>
+        </div>
+
+        <div class="filter-pills reveal" role="tablist" aria-label="Filter hierarchy tiers">
+          <button class="filter-pill is-active" type="button" data-filter="all">All 9 Ranks</button>
+          <button class="filter-pill" type="button" data-filter="high">High Command (7–9)</button>
+          <button class="filter-pill" type="button" data-filter="officer">Officer Corps (4–6)</button>
+          <button class="filter-pill" type="button" data-filter="enlisted">Active Force (1–3)</button>
+        </div>
+
+        <div class="rank-ladder">
+          <!-- RANK 9 -->
+          <div class="rank-item glass tier-apex is-expanded reveal" data-group="high">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">09</div>
+                <div class="rank-title-wrap">
+                  <h3>Supreme Captain</h3>
+                  <span>Absolute Commander-in-Chief · Sovereign Authority</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">High Command</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    The apex of the entire Plane Crazy Armed Forces. Holds final sovereign word over declarations of war, alliances, constitutional law, KOS approvals, and High Command appointments across all sectors.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: OMEGA // ALL SECTORS<br />
+                    MANDATE: FINAL VETO &amp; SUPREME DIRECTIVE
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 8 -->
+          <div class="rank-item glass tier-apex reveal" data-group="high">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">08</div>
+                <div class="rank-title-wrap">
+                  <h3>Supreme Chief Executive</h3>
+                  <span>Second-in-Command · Strategic Operations Head</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">High Command</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Directly enforces Supreme Captain directives, oversees cross-sector mobilization, chairs private High Command meetings, and executes high-level diplomacy and server administration.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: TIER-8 HIGH COMMAND<br />
+                    MANDATE: FLEET-WIDE EXECUTION &amp; DIPLOMACY
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 7 -->
+          <div class="rank-item glass tier-apex reveal" data-group="high">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">07</div>
+                <div class="rank-title-wrap">
+                  <h3>Executive</h3>
+                  <span>High Command Council · Policy &amp; Oversight</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">High Command</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Core voting members of the High Command inner circle. Audits promotion logs, manages KOS threat assessments, drafts operational policy, and supervises Head Marshals.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: TIER-7 COUNCIL<br />
+                    MANDATE: POLICY, AUDITS &amp; KOS REVIEW
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 6 -->
+          <div class="rank-item glass reveal" data-group="officer">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">06</div>
+                <div class="rank-title-wrap">
+                  <h3>Head Marshal</h3>
+                  <span>Sector Theater Commander</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">Officer Corps</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Commands entire branches (Air, Naval, Ground, or Tech) during major engagements. Sets build standards, approves officer evaluations, and coordinates joint multi-sector raids.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: SECTOR COMMAND<br />
+                    MANDATE: BRANCH DOCTRINE &amp; PROMOTION SIGN-OFF
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 5 -->
+          <div class="rank-item glass reveal" data-group="officer">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">05</div>
+                <div class="rank-title-wrap">
+                  <h3>Marshal</h3>
+                  <span>Senior Field Officer &amp; Training Examiner</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">Officer Corps</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Leads multi-squadron operations, conducts formal training drills, records official training logs, and recommends standout Squadron Leaders for senior command.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: FIELD COMMAND<br />
+                    MANDATE: TRAINING LOGS &amp; BATTLE COORDINATION
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 4 -->
+          <div class="rank-item glass reveal" data-group="officer">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">04</div>
+                <div class="rank-title-wrap">
+                  <h3>Squadron Leader</h3>
+                  <span>Tactical Unit Commander</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">Officer Corps</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Directs active combat wings, tank platoons, or naval task groups in-server. Mentors Captains and frontline personnel during patrols, skirmishes, and readiness exercises.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: SQUADRON LEAD<br />
+                    MANDATE: IN-SERVER FORMATION &amp; MENTORSHIP
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 3 -->
+          <div class="rank-item glass reveal" data-group="enlisted">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">03</div>
+                <div class="rank-title-wrap">
+                  <h3>Captain</h3>
+                  <span>Veteran Operator &amp; Fireteam Lead</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">Active Force</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Proven combat veterans who have passed multiple logged operations and engineering inspections. Trusted to lead small fireteams and guide incoming Cadets through basics.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: VETERAN TIER<br />
+                    MANDATE: FIRETEAM LEADERSHIP &amp; FIELD RELIABILITY
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 2 -->
+          <div class="rank-item glass reveal" data-group="enlisted">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">02</div>
+                <div class="rank-title-wrap">
+                  <h3>Pilot / Soldier / Marine</h3>
+                  <span>Certified Sector Operator (Air · Ground · Naval)</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">Active Force</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Full official members of PCAF who cleared onboarding, verified their Roblox identity, and earned their branch title — Pilot (Air), Soldier (Ground), Marine (Naval), or Tech Specialist.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: ACTIVE DEPLOYMENT<br />
+                    MANDATE: MISSION EXECUTION &amp; BUILD REFINEMENT
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RANK 1 -->
+          <div class="rank-item glass reveal" data-group="enlisted">
+            <div class="rank-main">
+              <div class="rank-left">
+                <div class="rank-num">01</div>
+                <div class="rank-title-wrap">
+                  <h3>Rookie / Cadet</h3>
+                  <span>Enlisted Recruit · Initial Evaluation Phase</span>
+                </div>
+              </div>
+              <div class="rank-right">
+                <span class="rank-division-pill">Active Force</span>
+                <span class="rank-chevron" aria-hidden="true">&#9662;</span>
+              </div>
+            </div>
+            <div class="rank-details">
+              <div class="rank-details-inner">
+                <div class="rank-details-content">
+                  <p>
+                    Where every legend starts. Newly accepted recruits complete Roblox verification, learn PCAF formations, submit their starter craft for review, and attend their first logged training.
+                  </p>
+                  <div class="rank-perm-box">
+                    CLEARANCE: RECRUIT ENTRY<br />
+                    MANDATE: VERIFICATION &amp; FIRST TRAINING LOG
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         04 // GOVERNANCE & OFFICIAL RULES
+         ====================================================== -->
+    <section id="governance" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="kicker">04 // LAW, ORDER &amp; PROTOCOL</span>
+            <h2 class="section-title">Three Branches.<br />Zero <span class="serif-soft">exceptions.</span></h2>
+          </div>
+          <p class="section-desc">
+            PCAF runs on constitutional separation of powers and clear operational regulations so talent rises cleanly and drama never survives.
+          </p>
+        </div>
+
+        <!-- 3-Branch Government Model -->
+        <div class="branches-grid">
+          <article class="bouncy-card glass branch-card reveal">
+            <span class="branch-badge">BRANCH 01</span>
+            <h3>Executive Branch</h3>
+            <p>
+              Commands day-to-day deployments, fleet readiness, server security, alliance diplomacy, and real-time combat operations across every sector.
+            </p>
+          </article>
+
+          <article class="bouncy-card glass branch-card reveal">
+            <span class="branch-badge">BRANCH 02</span>
+            <h3>Legislative Branch</h3>
+            <p>
+              Drafts, refines, and ratifies official PCAF charters, promotion standards, build specifications, and formal alliance treaties.
+            </p>
+          </article>
+
+          <article class="bouncy-card glass branch-card reveal">
+            <span class="branch-badge">BRANCH 03</span>
+            <h3>Judiciary Branch</h3>
+            <p>
+              Handles internal disputes, appeals, disciplinary hearings, and KOS verification fairly so every verdict is grounded in facts, not favoritism.
+            </p>
+          </article>
+        </div>
+
+        <!-- Official Code of Conduct & Rules -->
+        <div class="rules-grid">
+          <article class="bouncy-card glass rule-card reveal">
+            <div class="rule-num">01</div>
+            <div>
+              <h4>Mandatory Roblox Verification</h4>
+              <p>Every recruit must verify their Roblox account through official verification systems (e.g., Bloxlink) before gaining full sector clearance. Zero unverified alts.</p>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass rule-card reveal">
+            <div class="rule-num">02</div>
+            <div>
+              <h4>Respect the Chain of Command</h4>
+              <p>Follow lawful orders from Ranks 04–09 during live deployments and drills. Disagreements go cleanly through the Judiciary or officers — never public chat drama.</p>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass rule-card reveal">
+            <div class="rule-num">03</div>
+            <div>
+              <h4>Merit-Only Logged Promotions</h4>
+              <p>Asking or begging for promotions results in an instant setback. Advancement is earned strictly through recorded training logs, build quality, and field performance.</p>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass rule-card reveal">
+            <div class="rule-num">04</div>
+            <div>
+              <h4>Strict Diplomacy &amp; KOS Protocol</h4>
+              <p>Never attack verified allies or start unauthorized wars. Hostile engagements are governed strictly by the official Diplomacy channel and verified Kill On Sight (KOS) list.</p>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass rule-card reveal">
+            <div class="rule-num">05</div>
+            <div>
+              <h4>Operational Secrecy &amp; Originality</h4>
+              <p>Leaking High Command briefings, Tech blueprints, or private server links is immediate exile. Stolen builds are banned — represent PCAF with genuine skill.</p>
+            </div>
+          </article>
+
+          <article class="bouncy-card glass rule-card reveal">
+            <div class="rule-num">06</div>
+            <div>
+              <h4>Zero Toxicity &amp; Professional Composure</h4>
+              <p>We win cleanly and stay composed. Harassment, slurs, spamming, or embarrassing the horizontal Yellow-White-Yellow banner in public lobbies will not be tolerated.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         FINAL ENLISTMENT SANCTUARY
+         ====================================================== -->
+    <section id="enlist" class="container">
+      <div class="enlist-sanctuary glass reveal">
+        <div class="sanctuary-inner">
+          <span class="kicker">READY FOR RANK 01?</span>
+          <h2>Step under the horizontal banner.</h2>
+          <p>
+            Three calm questions, popped one at a time, delivered directly to PCAF Command’s inbox. No third-party forms — just your Roblox username, your strongest sector, and optional Discord.
+          </p>
+          <div class="pill-stage">
+            <button class="rubber-pill" type="button" data-open-enlist>
+              <span class="rubber-pill-orb" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="rubber-pill-text">Fill this form to get in</span>
+              <span class="rubber-pill-arrow" aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Calm Glass Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="flag-mini-horizontal sm" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>PLANE CRAZY ARMED FORCES (PCAF)</span>
+      </div>
+      <p>Horizontal Yellow · White · Yellow. Quiet precision, total supremacy.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Rubbery Stretchy Pill Dock on Scroll -->
+  <div class="floating-pill-dock" id="floatingPillDock">
+    <button class="rubber-pill" type="button" data-open-enlist>
+      <span class="rubber-pill-orb" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="rubber-pill-text">Fill this form to get in</span>
+      <span class="rubber-pill-arrow" aria-hidden="true">&rarr;</span>
+    </button>
+  </div>
+
+  <!-- ============================================================
+       ONE-QUESTION-AT-A-TIME LIQUID GLASS ENLISTMENT MODAL
+       ============================================================ -->
+  <div class="modal-backdrop" id="enlistModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="enlist-card">
+      <div class="enlist-header">
+        <div class="step-meta">
+          <span class="step-badge" id="stepBadge">QUESTION 01 / 03</span>
+          <div class="step-dots" id="stepDots" aria-hidden="true">
+            <i class="active"></i><i></i><i></i>
+          </div>
+        </div>
+        <button class="modal-close" id="closeModalBtn" type="button" aria-label="Close form">&times;</button>
+      </div>
+
+      <div class="enlist-body">
+        <!-- STEP 1: ROBLOX USERNAME -->
+        <div class="question-step is-active" id="step-1">
+          <span class="q-kicker">Step 01 // Identity</span>
+          <h2 class="q-title" id="modalTitle">What's your Roblox username?</h2>
+          <p class="q-hint">Drop your exact Roblox handle so Command can verify your profile.</p>
+
+          <input
+            type="text"
+            id="robloxUsername"
+            class="glass-input"
+            placeholder="e.g. AceBuilder_99"
+            autocomplete="off"
+          />
+          <div class="field-error" id="usernameError"></div>
+
+          <div class="q-actions">
+            <button class="btn-primary-glass" type="button" id="nextStep1">
+              Continue &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 2: SECTOR SELECTION -->
+        <div class="question-step" id="step-2">
+          <span class="q-kicker">Step 02 // Specialization</span>
+          <h2 class="q-title">What sector are you best in?</h2>
+          <p class="q-hint">Tap your strongest branch — the final step pops automatically.</p>
+
+          <div class="sector-options">
+            <button type="button" class="sector-choice" data-sector="Naval">
+              <span class="sector-choice-head"><span>Naval</span><span>⚓</span></span>
+              <span class="sector-choice-sub">Warships, carriers &amp; sea fleets</span>
+            </button>
+            <button type="button" class="sector-choice" data-sector="Ground">
+              <span class="sector-choice-head"><span>Ground</span><span>🛡️</span></span>
+              <span class="sector-choice-sub">Tanks, armor &amp; land siege</span>
+            </button>
+            <button type="button" class="sector-choice" data-sector="Air">
+              <span class="sector-choice-head"><span>Air</span><span>✈️</span></span>
+              <span class="sector-choice-sub">Jets, stealth fighters &amp; air ops</span>
+            </button>
+            <button type="button" class="sector-choice" data-sector="Tech">
+              <span class="sector-choice-head"><span>Tech</span><span>⚡</span></span>
+              <span class="sector-choice-sub">Mechanics, logic &amp; classified R&amp;D</span>
+            </button>
+          </div>
+          <div class="field-error" id="sectorError"></div>
+
+          <div class="q-actions">
+            <button class="btn-ghost" type="button" id="backStep2">&larr; Back</button>
+            <button class="btn-primary-glass" type="button" id="nextStep2">Continue &rarr;</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: OPTIONAL DISCORD -->
+        <div class="question-step" id="step-3">
+          <span class="q-kicker">Step 03 // Comms (Optional)</span>
+          <h2 class="q-title">Drop your Discord username?</h2>
+          <p class="q-hint">Optional — add it for faster server onboarding, or skip straight to send.</p>
+
+          <input
+            type="text"
+            id="discordUsername"
+            class="glass-input"
+            placeholder="e.g. yourhandle (optional)"
+            autocomplete="off"
+          />
+
+          <div class="q-actions">
+            <button class="btn-ghost" type="button" id="backStep3">&larr; Back</button>
+            <button class="btn-skip" type="button" id="skipStep3">Skip &amp; Send</button>
+            <button class="btn-primary-glass" type="button" id="submitEnlist">
+              Send to Command &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- STEP 4: DIRECT EMAIL DISPATCH -->
+        <div class="question-step" id="step-4">
+          <span class="q-kicker">Dossier Ready</span>
+          <h2 class="q-title">Opening your mail app.</h2>
+          <p class="q-hint">Everything is pre-filled and addressed directly to PCAF Command — just press Send.</p>
+
+          <div class="dossier-box">
+            <div class="dossier-row">
+              <span>Roblox User</span>
+              <strong id="summaryUser">—</strong>
+            </div>
+            <div class="dossier-row">
+              <span>Best Sector</span>
+              <strong id="summarySector">—</strong>
+            </div>
+            <div class="dossier-row">
+              <span>Discord</span>
+              <strong id="summaryDiscord">—</strong>
+            </div>
+            <div class="dossier-row">
+              <span>Direct To</span>
+              <strong id="summaryTargetMail">—</strong>
+            </div>
+          </div>
+
+          <div class="dispatch-actions">
+            <button class="btn-primary-glass" type="button" id="relaunchMailBtn" style="margin-left: 0;">
+              Open Mail App Again
+            </button>
+            <button class="btn-ghost" type="button" id="copyDossierBtn">
+              Copy Dossier
+            </button>
+            <button class="btn-skip" type="button" id="restartFormBtn" style="margin-left: auto;">
+              Start Over
+            </button>
+          </div>
+          <div class="copy-feedback" id="copyFeedback"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/enlist.js"></script>
+</body>
+</html>
